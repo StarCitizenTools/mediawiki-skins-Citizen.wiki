@@ -29,4 +29,4 @@ Please see [here](https://github.com/StarCitizenTools/mediawiki-skins-Citizen#sk
       "+<MODULE NAME>": "<RELATIVE PATH TO LESS FILE>",
 1. Submit a Pull Request on GitHub
 
-See [Adapting Citizen styles](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/wiki/Adapting-Citizen-styles) for tips on styles.
+See [Common conversion](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/wiki/Adapting-Citizen-styles#common-conversions) for tips on styles.
