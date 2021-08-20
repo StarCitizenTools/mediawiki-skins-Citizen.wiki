@@ -31,6 +31,15 @@ Please see [here](https://github.com/StarCitizenTools/mediawiki-skins-Citizen#sk
 
 ## Common conversions
 ### Colors
+#### Surface
+Name | Description | WMUI equivalent
+:--- | :--- | :---
+`--color-surface-0` | **Site background only** | ![#fff](https://via.placeholder.com/15/fff/000000?text=+) `#fff`
+`--color-surface-1` | Surface background 1 **(This is not the same as background 0)** | ![#fff](https://via.placeholder.com/15/fff/000000?text=+) `#fff`
+`--color-surface-2` | Surface background 2 | ![#f8f9fa](https://via.placeholder.com/15/f8f9fa/000000?text=+) `#f8f9fa`
+`--color-surface-3` | Surface background 3 | ![#eaecf0](https://via.placeholder.com/15/eaecf0/000000?text=+) `#eaecf0`
+`--color-surface-4` | Surface background 4 | ![#c8ccd1](https://via.placeholder.com/15/c8ccd1/000000?text=+) `#c8ccd1`, ![#a2a9b1](https://via.placeholder.com/15/a2a9b1/000000?text=+) `#a2a9b1`
+
 #### Text
 Name | Description | WMUI equivalent
 :--- | :--- | :---
