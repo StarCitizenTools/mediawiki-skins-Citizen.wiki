@@ -31,6 +31,14 @@ Please see [here](https://github.com/StarCitizenTools/mediawiki-skins-Citizen#sk
 
 ## Common conversions
 ### Colors
+#### Accent
+Name | Description | WMUI equivalent
+:--- | :--- | :---
+`--color-primary` | Primary color | ![#36c](https://via.placeholder.com/15/36c/000000?text=+) `#36c`
+`--color-destructive` | Destructive color | ![#d33](https://via.placeholder.com/15/d33/000000?text=+) `#d33`
+`--color-success` | Success color | ![#00af89](https://via.placeholder.com/15/00af89/000000?text=+) `#00af89`
+`--color-warning` | Warning color | ![#fc3](https://via.placeholder.com/15/fc3/000000?text=+) `#fc3`
+
 #### Border
 Use the following rule, you might have to specify which border (e.g. `border-top-color` for `border-top`)
 ```css
