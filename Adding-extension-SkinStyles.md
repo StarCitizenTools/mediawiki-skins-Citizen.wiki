@@ -34,9 +34,9 @@ Please see [here](https://github.com/StarCitizenTools/mediawiki-skins-Citizen#sk
 #### Text
 Name | Description | WMUI equivalent
 :--- | :--- | :---
---color-base--emphasized | Emphasized text color for title text | ![#000](https://via.placeholder.com/15/000/000000?text=+) `#000`
---color-base | Base text color for body text | ![#202122](https://via.placeholder.com/15/202122/000000?text=+) `#202122`
---color-base--subtle | Subtle text color for caption text | ![#54595d](https://via.placeholder.com/15/54595d/000000?text=+) `#54595d`, ![#72777d](https://via.placeholder.com/15/72777d/000000?text=+) `#72777d`
+`--color-base--emphasized` | Emphasized text color for title text | ![#000](https://via.placeholder.com/15/000/000000?text=+) `#000`
+`--color-base` | Base text color for body text | ![#202122](https://via.placeholder.com/15/202122/000000?text=+) `#202122`
+`--color-base--subtle` | Subtle text color for caption text | ![#54595d](https://via.placeholder.com/15/54595d/000000?text=+) `#54595d`, ![#72777d](https://via.placeholder.com/15/72777d/000000?text=+) `#72777d`
 
 ### Icons
 #### Patching icon color in dark theme
