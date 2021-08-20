@@ -1,1 +1,1 @@
-Translations in Citizen is handled by [translatewiki.net](https://translatewiki.net). Click [here](https://translatewiki.net/wiki/Special:Translate/mediawiki-skin-citizen) to start translating.
+Translations in Citizen is handled by [translatewiki.net](https://translatewiki.net). [Click here to start translating](https://translatewiki.net/wiki/Special:Translate/mediawiki-skin-citizen).
