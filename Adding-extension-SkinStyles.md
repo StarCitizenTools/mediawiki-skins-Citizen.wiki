@@ -31,6 +31,12 @@ Please see [here](https://github.com/StarCitizenTools/mediawiki-skins-Citizen#sk
 
 ## Common conversions
 ### Colors
+#### Border
+Use the following rule, you might have to specify which border (e.g. `border-top-color` for `border-top`)
+```css
+border-color: var( --border-color-base );
+```
+
 #### Surface
 Name | Description | WMUI equivalent
 :--- | :--- | :---
