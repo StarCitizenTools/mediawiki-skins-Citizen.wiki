@@ -1,3 +1,5 @@
+Please see [here](https://github.com/StarCitizenTools/mediawiki-skins-Citizen#skinstyles) for current status of SkinStyles.
+
 ## Step by step guide
 1. Go to the extension's repository
 1. Set the branch to `REL1_35` _(if none exists use master)_
