@@ -1,3 +1,9 @@
+## Applying Citizen styles in templates
+There are multiple ways to apply Citizen styles in your wiki's templates through CSS variables:
+1. [Extension:TemplateStyles](https://www.mediawiki.org/wiki/Extension:TemplateStyles), you will also need [Extension:TemplateStylesExtender](https://www.mediawiki.org/wiki/Extension:TemplateStylesExtender) to use CSS variables
+1. [Extension:CSS](https://www.mediawiki.org/wiki/Extension:CSS)
+1. `MediaWiki:Citizen.css` on your wiki
+
 ## Common conversions
 ### Colors
 #### Accent
