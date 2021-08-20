@@ -3,5 +3,9 @@
 * [https://github.com/StarCitizenTools/mediawiki-skins-Citizen/blob/main/CODE_OF_CONDUCT.md Code of Conduct]
 
 == Using the skin ==
+* [[Customizing for your wiki]]
+* [[Styling templates]]
 
 == Contributing ==
+* [[Adding extension SkinStyles]]
+* [[Translating]]
