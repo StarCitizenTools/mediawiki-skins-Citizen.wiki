@@ -1,0 +1,28 @@
+## Step by step guide
+1. Go to the extension's repository
+1. Set the branch to `REL1_35` _(if none exists use master)_
+1. Open `extension.json` _(root directory)_
+1. Copy the value of `"name"` and create a folder with that name under the `skinStyles/extensions/` folder in Citizen's repo
+1. Find `"ResourceModules"` in `extension.json`
+1. For each of the ResourceModules that contains a `"styles"` object:
+   1. Create a LESS file using the name of the ResourceModule (e.g. `ext.tabberNeue.less`) and place it inside the folder that you created
+   1. Place and fill in the below documentation header on the top of the file ([example](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/blob/7eea4b9f8a64741af690578c702dff68a653ef98/skinStyles/extensions/WikiEditor/ext.wikiEditor.less#L1)):
+      ```less
+      /*
+       * Citizen
+       *
+       * SkinStyles for <EXTENSION NAME>
+       * Module: <MODULE NAME>
+       * Version: <BRANCH> <COMMIT>
+       *
+       * Date: <LAST UPDATED DATE, in YYYY-MM-DD>
+      */
+      ```
+   1. Open the CSS/LESS files defined in the `"styles"` object in `extension.json`
+   1. Copy the styles and only keep and add rules that you need _(if there are multiple files, please prepend the styles with a comment containing the name of the file ([example](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/blob/7eea4b9f8a64741af690578c702dff68a653ef98/skinStyles/extensions/WikiEditor/ext.wikiEditor.less#L11)))_
+   1. Open `skin.json` in Citizen _(root directory)_
+   1. Find `ResourceModuleSkinStyles` in `skin.json`
+   1. Edit and add the line below ([example](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/blob/7eea4b9f8a64741af690578c702dff68a653ef98/skin.json#L525)):
+      ```json
+      "+<MODULE NAME>": "<RELATIVE PATH TO LESS FILE>",
+1. Submit a Pull Request on GitHub
