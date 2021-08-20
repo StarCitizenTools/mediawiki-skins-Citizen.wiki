@@ -28,3 +28,13 @@ Please see [here](https://github.com/StarCitizenTools/mediawiki-skins-Citizen#sk
       ```json
       "+<MODULE NAME>": "<RELATIVE PATH TO LESS FILE>",
 1. Submit a Pull Request on GitHub
+
+## Common conversions
+### Colors
+
+### Icons
+#### Patching icon color in dark theme
+Icons might need to be "flipped" to be visible in dark theme. Simply add the following rule to the direct element that contains the icon:
+```CSS
+filter: invert( 1 ) hue-rotate( 180deg );
+```
