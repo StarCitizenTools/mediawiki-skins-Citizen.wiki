@@ -1,0 +1,2 @@
+* [[Home]] of the Wiki
+* [https://github.com/StarCitizenTools/mediawiki-skins-Citizen/blob/main/CODE_OF_CONDUCT.md Code of Conduct]
