@@ -35,6 +35,12 @@ Name | Description | WMUI equivalent
 `--color-surface-3` | Surface background 3 | ![#eaecf0](https://via.placeholder.com/15/eaecf0/000000?text=+) `#eaecf0`
 `--color-surface-4` | Surface background 4 | ![#c8ccd1](https://via.placeholder.com/15/c8ccd1/000000?text=+) `#c8ccd1`, ![#a2a9b1](https://via.placeholder.com/15/a2a9b1/000000?text=+) `#a2a9b1`
 
+#### Shadow
+Name | Description | WMUI equivalent
+:--- | :--- | :---
+`--box-shadow-card` | Card shadow | `@box-shadow-card`
+`--box-shadow-dialog` | Dialog shadow | `@box-shadow-dialog`
+
 #### Text
 Name | Description | WMUI equivalent
 :--- | :--- | :---
