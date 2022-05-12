@@ -17,3 +17,18 @@ For example, putting the following code on `MediaWiki:Citizen.css` will set the 
     --width-layout: 1280px; /* Slightly wider content */
 }
 ```
+
+## Changing the primary color
+Citizen uses the HSL syntax for primary color to calculate right color for different themes.
+
+Primary colors are then apply throughout all UI elements, including all supported extensions through skinStyles.
+
+By default, Citizen uses the Wikimedia UI default primary color: ![#36c](https://via.placeholder.com/15/36c/000000?text=+) `#36c` / `hsl(220,60%,50%)`
+
+To change your primary color, simply convert your desired color to HSL to set the following variables:
+
+Property | Description | Default value
+:--- | :--- | :---
+`--color-primary__h` | Hue of primary color in light mode | `220`
+`--color-primary__s` | Saturation of primary color in light mode | `60%`
+`--color-primary__l` | Lightness of primary color in light mode | `50%`
