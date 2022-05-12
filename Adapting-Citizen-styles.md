@@ -1,3 +1,6 @@
+This page is about how you can use Citizen styles on your wiki pages and templates.
+[Click here](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/wiki/Customizing-Citizen-styles) for information on how to customize Citizen styles for your wiki.
+
 ## Applying Citizen styles in templates
 There are multiple ways to apply Citizen styles in your wiki's templates through CSS variables:
 1. [Extension:TemplateStyles](https://www.mediawiki.org/wiki/Extension:TemplateStyles), you will also need [Extension:TemplateStylesExtender](https://www.mediawiki.org/wiki/Extension:TemplateStylesExtender) to use CSS variables
