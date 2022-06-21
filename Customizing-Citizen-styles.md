@@ -32,3 +32,14 @@ Property | Description | Default value
 `--color-primary__h` | Hue of primary color in light mode | `220`
 `--color-primary__s` | Saturation of primary color in light mode | `60%`
 `--color-primary__l` | Lightness of primary color in light mode | `50%`
+
+## Changing fonts
+Citizen uses CSS variable to define fonts used through the skin and extension styles.
+
+You can change the default fonts by simply redefining the CSS variables.
+
+Property | Description | Default value
+:--- | :--- | :---
+`--font-family-base` | Default fonts, used in most places | `'Roboto',system-ui,-apple-system,sans-serif`
+`--font-family-serif` | Serif fonts, used in blockquotes and some cases | `Georgia,serif`
+`--font-family-monospace` | Monospace fonts, used in editors and code blocks | `'SFMono-Regular','Menlo','Roboto Mono','Consolas','Liberation Mono','Courier New',monospace`
