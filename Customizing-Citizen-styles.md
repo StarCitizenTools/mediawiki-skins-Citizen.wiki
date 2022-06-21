@@ -38,6 +38,9 @@ Citizen uses CSS variable to define fonts used through the skin and extension st
 
 You can change the default fonts by simply redefining the CSS variables.
 
+Since Citizen uses variable fonts heavily, it is recommended to use a variable font for replacement so the
+font styles are preserved.
+
 Property | Description | Default value
 :--- | :--- | :---
 `--font-family-base` | Default fonts, used in most places | `'Roboto',system-ui,-apple-system,sans-serif`
