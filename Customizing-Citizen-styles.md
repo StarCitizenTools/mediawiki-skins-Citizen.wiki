@@ -18,7 +18,29 @@ For example, putting the following code on `MediaWiki:Citizen.css` will set the 
 }
 ```
 
-## Changing the primary color
+### Changing color scheme
+Citizen uses CSS variables to control the color scheme of the UI.
+
+[Supported extensions](https://github.com/StarCitizenTools/mediawiki-skins-Citizen#skinstyles) use the same variables. Please feel free to [open an issue](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/issues) or [submit a PR](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/pulls) if you want to [add new support](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/wiki/Adding-extension-SkinStyles). 
+
+#### Themes
+You can use these class to define custom styles for each theme.
+
+Class | Description
+:--- | :---
+`.skin-citizen-light` | light theme
+`.skin-citizen-dark` | dark theme
+
+#### Surface color
+Property | Description
+:--- | :---
+`--color-surface-0` | **Site background only** (e.g. surface that has the same color as site background)
+`--color-surface-1` | Surface background 1 (e.g. modal, dropdown) (this has the same color as site background (#fff) in light mode)
+`--color-surface-2` | Surface background 2
+`--color-surface-3` | Surface background 3
+`--color-surface-4` | Surface background 4
+
+### Primary color
 Citizen uses the HSL syntax for primary color to calculate right color for different themes.
 
 Primary colors are then apply throughout all UI elements, including all supported extensions through skinStyles.
@@ -32,6 +54,13 @@ Property | Description | Default value
 `--color-primary__h` | Hue of primary color in light mode | `220`
 `--color-primary__s` | Saturation of primary color in light mode | `60%`
 `--color-primary__l` | Lightness of primary color in light mode | `50%`
+
+#### Text color
+Property | Description
+:--- | :---
+`--color-base` | Base text color (e.g. body text)
+`--color-base--emphasized` | Emphasized text color (e.g. title)
+`--color-base--subtle` | Subtle text color (e.g. caption)
 
 ## Changing fonts
 Citizen uses CSS variable to define fonts used through the skin and extension styles.
