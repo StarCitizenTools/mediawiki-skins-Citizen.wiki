@@ -40,7 +40,7 @@ Property | Description
 `--color-surface-3` | Surface background 3
 `--color-surface-4` | Surface background 4
 
-### Primary color
+#### Primary color
 Citizen uses the HSL syntax for primary color to calculate right color for different themes.
 
 Primary colors are then apply throughout all UI elements, including all supported extensions through skinStyles.
