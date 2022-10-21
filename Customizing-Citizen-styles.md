@@ -28,8 +28,8 @@ You can use these class to define custom styles for each theme.
 
 Class | Description
 :--- | :---
-`.skin-citizen-light` | light theme
-`.skin-citizen-dark` | dark theme
+`.skin-citizen-light` | Light theme
+`.skin-citizen-dark` | Dark theme
 
 #### Surface color
 Property | Description
