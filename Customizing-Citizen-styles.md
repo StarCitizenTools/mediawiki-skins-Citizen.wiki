@@ -62,6 +62,23 @@ Property | Description
 `--color-base--emphasized` | Emphasized text color (e.g. title)
 `--color-base--subtle` | Subtle text color (e.g. caption)
 
+#### Examples
+To customize light theme color scheme, you can:
+
+```css
+/* Make light theme great again */
+.skin-citizen-light {
+    --color-surface-0: red;
+    --color-surface-1: lime;
+    --color-surface-2: fuchsia;
+    --color-surface-3: yellow;
+    --color-surface-4: aqua;
+    --color-base: blue;
+    --color-base--emphasized: darkblue;
+    --color-base--subtle: cornflowerblue;
+}
+```
+
 ## Changing fonts
 Citizen uses CSS variable to define fonts used through the skin and extension styles.
 
