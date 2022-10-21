@@ -67,7 +67,7 @@ To customize light theme color scheme, you can:
 
 ```css
 /* Make light theme great again */
-.skin-citizen-light {
+:root.skin-citizen-light {
     --color-surface-0: red;
     --color-surface-1: lime;
     --color-surface-2: fuchsia;
