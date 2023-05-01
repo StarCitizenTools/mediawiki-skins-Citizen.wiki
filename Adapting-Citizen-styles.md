@@ -13,6 +13,7 @@ There are multiple ways to apply Citizen styles in your wiki's templates through
 * `.floatright` - responsive float right, commonly used in templates like infobox.
 * `.floatleft` - responsive float left.
 * `.floatnone` - clear both sides.
+* `.citizen-table-nowrap` - disable table wrapper on the current table or its direct children
 
 ## Common conversions
 ### Colors
