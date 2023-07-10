@@ -57,5 +57,5 @@ Name | Description | WMUI equivalent
 #### Patching icon color in dark theme
 Icons might need to be "flipped" to be visible in dark theme. Simply add the following rule to the direct element that contains the icon:
 ```CSS
-filter: invert( 1 ) hue-rotate( 180deg );
+filter: var( --filter-invert );
 ```
