@@ -2,7 +2,7 @@ Please see [here](https://github.com/StarCitizenTools/mediawiki-skins-Citizen#sk
 
 ## Step by step guide
 1. Go to the extension's repository
-1. Set the branch to `REL1_35` _(if none exists use master)_
+1. Set the branch to `REL1_39` _(if none exists use `master` or `main`)_
 1. Open `extension.json` _(root directory)_
 1. Copy the value of `"name"` and create a folder with that name under the `skinStyles/extensions/` folder in Citizen's repo
 1. Find `"ResourceModules"` in `extension.json`
