@@ -90,5 +90,5 @@ font styles are preserved.
 Property | Description | Default value
 :--- | :--- | :---
 `--font-family-citizen-base` | Default fonts, used in most places | `'Roboto'`
-`--font-family-citizen-serif` | Serif fonts, used in blockquotes and some cases | `Roboto Serif`
+`--font-family-citizen-serif` | Serif fonts, used in blockquotes and some cases | `'Roboto Serif'`
 `--font-family-citizen-monospace` | Monospace fonts, used in editors and code blocks | `'Roboto Mono'`
