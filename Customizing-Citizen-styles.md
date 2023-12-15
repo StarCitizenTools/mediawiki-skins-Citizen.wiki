@@ -89,6 +89,6 @@ font styles are preserved.
 
 Property | Description | Default value
 :--- | :--- | :---
-`--font-family-base` | Default fonts, used in most places | `'Roboto',system-ui,-apple-system,sans-serif`
-`--font-family-serif` | Serif fonts, used in blockquotes and some cases | `Georgia,serif`
-`--font-family-monospace` | Monospace fonts, used in editors and code blocks | `'SFMono-Regular','Menlo','Roboto Mono','Consolas','Liberation Mono','Courier New',monospace`
+`--font-family-citizen-base` | Default fonts, used in most places | `'Roboto'`
+`--font-family-citizen-serif` | Serif fonts, used in blockquotes and some cases | `Roboto Serif`
+`--font-family-citizen-monospace` | Monospace fonts, used in editors and code blocks | `'Roboto Mono'`
