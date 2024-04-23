@@ -1,5 +1,5 @@
 = Citizen Wiki =
-* [[Home]] of the Wiki
+* [[Home]]
 * [https://github.com/StarCitizenTools/mediawiki-skins-Citizen/blob/main/CHANGELOG.md Changelog]
 * [https://github.com/StarCitizenTools/mediawiki-skins-Citizen/blob/main/CODE_OF_CONDUCT.md Code of Conduct]
 * [[Using Citizen styles]]
