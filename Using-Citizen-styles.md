@@ -21,7 +21,7 @@ There are multiple ways to apply Citizen styles in your wiki's templates through
 #### Accent
 Name | Description | WMUI equivalent
 :--- | :--- | :---
-`--color-primary` | Primary color | ![#36c](https://via.placeholder.com/15/36c/000000?text=+) `#36c`
+`--color-progressive` | Primary color | ![#36c](https://via.placeholder.com/15/36c/000000?text=+) `#36c`
 `--color-destructive` | Destructive color | ![#d33](https://via.placeholder.com/15/d33/000000?text=+) `#d33`
 `--color-success` | Success color | ![#00af89](https://via.placeholder.com/15/00af89/000000?text=+) `#00af89`
 `--color-warning` | Warning color | ![#fc3](https://via.placeholder.com/15/fc3/000000?text=+) `#fc3`
@@ -50,9 +50,9 @@ Name | Description | WMUI equivalent
 #### Text
 Name | Description | WMUI equivalent
 :--- | :--- | :---
-`--color-base--emphasized` | Emphasized text color for title text | ![#000](https://via.placeholder.com/15/000/000000?text=+) `#000`
+`--color-emphasized` | Emphasized text color for title text | ![#000](https://via.placeholder.com/15/000/000000?text=+) `#000`
 `--color-base` | Base text color for body text | ![#202122](https://via.placeholder.com/15/202122/000000?text=+) `#202122`
-`--color-base--subtle` | Subtle text color for caption text | ![#54595d](https://via.placeholder.com/15/54595d/000000?text=+) `#54595d`, ![#72777d](https://via.placeholder.com/15/72777d/000000?text=+) `#72777d`
+`--color-subtle` | Subtle text color for caption text | ![#54595d](https://via.placeholder.com/15/54595d/000000?text=+) `#54595d`, ![#72777d](https://via.placeholder.com/15/72777d/000000?text=+) `#72777d`
 
 ### Icons
 #### Patching icon color in dark theme
