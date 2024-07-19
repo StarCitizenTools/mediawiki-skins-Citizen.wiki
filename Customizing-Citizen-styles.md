@@ -15,8 +15,9 @@ You can use these class to define custom styles for each theme.
 
 Class | Description
 :--- | :---
-`.skin-citizen-light` | Light theme
-`.skin-citizen-dark` | Dark theme
+`.skin-theme-clientpref-light` | Light theme
+`.skin-theme-clientpref-night` | Dark theme
+`.skin-theme-clientpref-auto` | Auto theme
 
 #### Surface color
 Property | Description
