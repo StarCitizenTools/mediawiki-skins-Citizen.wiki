@@ -47,15 +47,15 @@ Property | Description | Default value
 Property | Description
 :--- | :---
 `--color-base` | Base text color (e.g. body text)
-`--color-base--emphasized` | Emphasized text color (e.g. title)
-`--color-base--subtle` | Subtle text color (e.g. caption)
+`--color-emphasized` | Emphasized text color (e.g. title)
+`--color-subtle` | Subtle text color (e.g. caption)
 
 #### Examples
 To customize light theme color scheme, you can:
 
 ```css
 /* Make light theme great again */
-:root.skin-citizen-light {
+:root.skin-theme-clientpref-light {
     --color-surface-0: red;
     --color-surface-1: lime;
     --color-surface-2: fuchsia;
