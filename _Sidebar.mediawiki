@@ -4,6 +4,7 @@
 * [https://github.com/StarCitizenTools/mediawiki-skins-Citizen/blob/main/CODE_OF_CONDUCT.md Code of Conduct]
 * [[Using Citizen styles]]
 * [[Customizing Citizen styles]]
+* [[Curated wikis]]
 
 == Contributing ==
 * [[Adding extension SkinStyles]]
