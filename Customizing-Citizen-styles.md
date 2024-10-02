@@ -8,16 +8,20 @@ To allow site styles to work on some special pages, you will need to set [$wgAll
 ### Changing color scheme
 Citizen uses CSS variables to control the color scheme of the UI.
 
+It is recommended to use Citizen CSS variables directly because they are adapted to the current theme.
+
 [Supported extensions](https://github.com/StarCitizenTools/mediawiki-skins-Citizen#skinstyles) use the same variables. Please feel free to [open an issue](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/issues) or [submit a PR](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/pulls) if you want to [add new support](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/wiki/Adding-extension-SkinStyles). 
 
 #### Themes
 You can use these class to define custom styles for each theme.
 
+For more detailed usage on defining specific styles for each theme, see the guide for [adapting dark mode on MediaWiki](https://www.mediawiki.org/wiki/Recommendations_for_night_mode_compatibility_on_Wikimedia_wikis#Target_night_mode_using_standard_media_query_as_well_as_HTML_classes).
+
 Class | Description
 :--- | :---
 `.skin-theme-clientpref-light` | Light theme
 `.skin-theme-clientpref-night` | Dark theme
-`.skin-theme-clientpref-auto` | Auto theme
+`.skin-theme-clientpref-os` | Auto theme
 
 #### Surface color
 Property | Description
