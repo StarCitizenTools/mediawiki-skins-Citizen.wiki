@@ -4,7 +4,7 @@ This page is about how you can customize Citizen styles on your wiki.
 
 ## Quick start
 1. Set [$wgAllowSiteCSSOnRestrictedPages](https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:$wgAllowSiteCSSOnRestrictedPages) to `true` to allow site styles to work on some special pages (e.g. Special:UserLogin).
-2. Try changing `--color-primary__h` to a different value in `MediaWiki:Citizen.css`:
+2. Try changing `--color-primary__h` to a different value in `MediaWiki:Citizen.css` on your wiki:
 ```css
 :root {
     /* Pink is the new black */
