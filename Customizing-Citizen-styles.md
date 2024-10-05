@@ -89,6 +89,7 @@ Property | Description | Default value
 To change the base font to the best font aka Comic Sans MS, you can:
 
 ```css
+/* Bless the wiki with the pinnacle of typography */
 :root {
     --font-family-base: 'Comic Sans MS';
 }
