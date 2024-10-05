@@ -105,6 +105,12 @@ To change the base font to the best font aka Comic Sans MS, you can:
 ## Changing page width
 Citizen uses CSS variable `--width-layout` to define page content width. You can redefine the variable on either the html or the body element.
 
+Option | Selector | Default value
+:--- | :--- | :---
+Standard | `:root.citizen-feature-custom-width-clientpref-standard` | `1080px`
+Wide | `:root.citizen-feature-custom-width-clientpref-wide` | `1600px`
+Full | `:root.citizen-feature-custom-width-clientpref-full` | `100vw`
+
 ### Examples
 To change the page width on the WasabiMayo page, you can:
 
