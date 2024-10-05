@@ -12,6 +12,21 @@ It is recommended to use Citizen CSS variables directly because they are adapted
 
 [Supported extensions](https://github.com/StarCitizenTools/mediawiki-skins-Citizen#skinstyles) use the same variables. Please feel free to [open an issue](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/issues) or [submit a PR](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/pulls) if you want to [add new support](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/wiki/Adding-extension-SkinStyles). 
 
+#### Primary color
+Citizen uses the HSL syntax for primary color to calculate right colors for different themes, including surface colors, text colors, etc.
+
+Primary colors are then apply throughout all UI elements, including all supported extensions through skinStyles.
+
+By default, Citizen uses the Wikimedia UI default primary color: ![#36c](https://via.placeholder.com/15/36c/000000?text=+) `#36c` / `hsl(220,60%,50%)`
+
+To change your primary color, simply convert your desired color to HSL to set the following variables:
+
+Property | Description | Default value
+:--- | :--- | :---
+`--color-primary__h` | Hue of primary color, this will affect other text and surface colors | `220`
+`--color-primary__s` | Saturation of primary color in light mode | `60%`
+`--color-primary__l` | Lightness of primary color in light mode | `50%`
+
 #### Themes
 You can use these class to define custom styles for each theme.
 
@@ -31,21 +46,6 @@ Property | Description
 `--color-surface-2` | Surface background 2
 `--color-surface-3` | Surface background 3
 `--color-surface-4` | Surface background 4
-
-#### Primary color
-Citizen uses the HSL syntax for primary color to calculate right color for different themes.
-
-Primary colors are then apply throughout all UI elements, including all supported extensions through skinStyles.
-
-By default, Citizen uses the Wikimedia UI default primary color: ![#36c](https://via.placeholder.com/15/36c/000000?text=+) `#36c` / `hsl(220,60%,50%)`
-
-To change your primary color, simply convert your desired color to HSL to set the following variables:
-
-Property | Description | Default value
-:--- | :--- | :---
-`--color-primary__h` | Hue of primary color in light mode | `220`
-`--color-primary__s` | Saturation of primary color in light mode | `60%`
-`--color-primary__l` | Lightness of primary color in light mode | `50%`
 
 #### Text color
 Property | Description
