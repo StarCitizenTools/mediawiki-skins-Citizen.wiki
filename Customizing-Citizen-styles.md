@@ -1,6 +1,6 @@
 This page is about how you can customize Citizen styles on your wiki.
 
-[Click here](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/wiki/Adapting-Citizen-styles) for information on how to adapt Citizen styles on your wiki.
+[Click here](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/wiki/Using-Citizen-styles) for information on how to adapt Citizen styles on your wiki.
 
 ## Note
 To allow site styles to work on some special pages, you will need to set [$wgAllowSiteCSSOnRestrictedPages](https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:$wgAllowSiteCSSOnRestrictedPages) to `true`.
