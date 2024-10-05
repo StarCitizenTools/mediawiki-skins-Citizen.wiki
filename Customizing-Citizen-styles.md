@@ -84,3 +84,16 @@ Property | Description | Default value
 `--font-family-citizen-base` | Default fonts, used in most places | `'Roboto'`
 `--font-family-citizen-serif` | Serif fonts, used in blockquotes and some cases | `'Roboto Serif'`
 `--font-family-citizen-monospace` | Monospace fonts, used in editors and code blocks | `'Roboto Mono'`
+
+## Changing page width
+Citizen uses CSS variable `--width-layout` to define page content width. You can redefine the variable on either the html or the body element.
+
+#### Examples
+To change the page width on the WasabiMayo page, you can:
+
+```css
+/* Make WasabiMayo full-width */
+.page-WasabiMayo {
+    --width-layout: 100vw;
+}
+```
