@@ -3,8 +3,9 @@ This page is about how you can customize Citizen styles on your wiki.
 [Click here](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/wiki/Using-Citizen-styles) for information on how to adapt Citizen styles on your wiki.
 
 ## Quick start
-1. Set [$wgAllowSiteCSSOnRestrictedPages](https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:$wgAllowSiteCSSOnRestrictedPages) to `true` to allow site styles to work on some special pages (e.g. Special:UserLogin).
-2. Try changing `--color-primary__h` to a different value in `MediaWiki:Citizen.css` on your wiki:
+1. If you don't know how to write CSS and use Dev Tools, it is highly recommended to learn those to make your time much easier! [Guide on DevTools](https://river.me/blog/dev-tools/)
+2. Set [$wgAllowSiteCSSOnRestrictedPages](https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:$wgAllowSiteCSSOnRestrictedPages) to `true` to allow site styles to work on some special pages (e.g. Special:UserLogin).
+3. Try changing `--color-primary__h` to a different value in `MediaWiki:Citizen.css` on your wiki:
 ```css
 :root {
     /* Pink is the new black */
