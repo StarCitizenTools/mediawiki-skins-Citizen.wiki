@@ -5,14 +5,14 @@ This page is about how you can customize Citizen styles on your wiki.
 ## Note
 To allow site styles to work on some special pages, you will need to set [$wgAllowSiteCSSOnRestrictedPages](https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:$wgAllowSiteCSSOnRestrictedPages) to `true`.
 
-### Changing color scheme
+## Changing color scheme
 Citizen uses CSS variables to control the color scheme of the UI.
 
 It is recommended to use Citizen CSS variables directly because they are adapted to the current theme.
 
 [Supported extensions](https://github.com/StarCitizenTools/mediawiki-skins-Citizen#skinstyles) use the same variables. Please feel free to [open an issue](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/issues) or [submit a PR](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/pulls) if you want to [add new support](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/wiki/Adding-extension-SkinStyles). 
 
-#### Primary color
+### Primary color
 Citizen uses the HSL syntax for primary color to calculate right colors for different themes, including surface colors, text colors, etc.
 
 Primary colors are then apply throughout all UI elements, including all supported extensions through skinStyles.
@@ -27,7 +27,7 @@ Property | Description | Default value
 `--color-primary__s` | Saturation of primary color in light mode | `60%`
 `--color-primary__l` | Lightness of primary color in light mode | `50%`
 
-#### Themes
+### Themes
 You can use these class to define custom styles for each theme.
 
 For more detailed usage on defining specific styles for each theme, see the guide for [adapting dark mode on MediaWiki](https://www.mediawiki.org/wiki/Recommendations_for_night_mode_compatibility_on_Wikimedia_wikis#Target_night_mode_using_standard_media_query_as_well_as_HTML_classes).
@@ -38,7 +38,7 @@ Class | Description
 `.skin-theme-clientpref-night` | Dark theme
 `.skin-theme-clientpref-os` | Auto theme
 
-#### Surface color
+### Surface color
 Property | Description
 :--- | :---
 `--color-surface-0` | **Site background only** (e.g. surface that has the same color as site background)
@@ -47,7 +47,7 @@ Property | Description
 `--color-surface-3` | Surface background 3
 `--color-surface-4` | Surface background 4
 
-#### Text color
+### Text color
 Property | Description
 :--- | :---
 `--color-base` | Base text color (e.g. body text)
@@ -85,7 +85,7 @@ Property | Description | Default value
 `--font-family-citizen-serif` | Serif fonts, used in blockquotes and some cases | `'Roboto Serif'`
 `--font-family-citizen-monospace` | Monospace fonts, used in editors and code blocks | `'Roboto Mono'`
 
-#### Examples
+### Examples
 To change the base font to the best font aka Comic Sans MS, you can:
 
 ```css
@@ -98,7 +98,7 @@ To change the base font to the best font aka Comic Sans MS, you can:
 ## Changing page width
 Citizen uses CSS variable `--width-layout` to define page content width. You can redefine the variable on either the html or the body element.
 
-#### Examples
+### Examples
 To change the page width on the WasabiMayo page, you can:
 
 ```css
