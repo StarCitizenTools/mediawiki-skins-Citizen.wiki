@@ -85,6 +85,15 @@ Property | Description | Default value
 `--font-family-citizen-serif` | Serif fonts, used in blockquotes and some cases | `'Roboto Serif'`
 `--font-family-citizen-monospace` | Monospace fonts, used in editors and code blocks | `'Roboto Mono'`
 
+#### Examples
+To change the base font to the best font aka Comic Sans MS, you can:
+
+```css
+:root {
+    --font-family-base: 'Comic Sans MS';
+}
+```
+
 ## Changing page width
 Citizen uses CSS variable `--width-layout` to define page content width. You can redefine the variable on either the html or the body element.
 
