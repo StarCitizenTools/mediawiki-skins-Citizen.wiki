@@ -8,6 +8,8 @@ There are multiple ways to apply Citizen styles in your wiki's templates through
 1. [Extension:CSS](https://www.mediawiki.org/wiki/Extension:CSS)
 1. `MediaWiki:Citizen.css` on your wiki
 
+It is recommended to use CSS variables as they adjust according to the current theme.
+
 ## Helpful classes
 Class | Description
 :--- | :---
