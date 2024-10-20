@@ -9,11 +9,16 @@ There are multiple ways to apply Citizen styles in your wiki's templates through
 1. `MediaWiki:Citizen.css` on your wiki
 
 ## Helpful classes
-* `.floatright` - responsive float right, commonly used in templates like infobox.
-* `.floatleft` - responsive float left.
-* `.floatnone` - clear both sides.
-* `.citizen-overflow` - wrap content in a container and add overflow handling
-* `.citizen-table-nowrap` - disable table wrapper on the current table or its direct children
+Class | Description
+:--- | :---
+`.floatright` | Responsive float right, commonly used in templates like infobox
+`.floatleft | Responsive float left
+`.floatnone | Clear both sides
+`.citizen-overflow` | Wrap content in a container and add overflow handling
+`.citizen-table-nowrap` | Disable table wrapping
+`.wikitable` | Apply Citizen's wikitable styles
+`.wikitable--border` | Add vertical border to Citizen wikitable, use with `.wikitable`
+`.wikitable--stripe` | Add striped rows to Citizen wikitable, use with `.wikitable`
 
 ## Common conversions
 ### Colors
