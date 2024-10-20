@@ -9,7 +9,6 @@ There are multiple ways to apply Citizen styles in your wiki's templates through
 1. `MediaWiki:Citizen.css` on your wiki
 
 ## Helpful classes
-* `.skin-citizen-{THEME NAME}` - use to target specific themes. (e.g. `.skin-citizen-dark` for dark theme)
 * `.floatright` - responsive float right, commonly used in templates like infobox.
 * `.floatleft` - responsive float left.
 * `.floatnone` - clear both sides.
