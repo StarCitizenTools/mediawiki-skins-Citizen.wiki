@@ -12,8 +12,8 @@ There are multiple ways to apply Citizen styles in your wiki's templates through
 Class | Description
 :--- | :---
 `.floatright` | Responsive float right, commonly used in templates like infobox
-`.floatleft | Responsive float left
-`.floatnone | Clear both sides
+`.floatleft` | Responsive float left
+`.floatnone` | Clear both sides
 `.citizen-overflow` | Wrap content in a container and add overflow handling
 `.citizen-table-nowrap` | Disable table wrapping
 `.wikitable` | Apply Citizen's wikitable styles
