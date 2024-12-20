@@ -17,6 +17,7 @@ Class | Description
 `.floatleft` | Responsive float left
 `.floatnone` | Clear both sides
 `.citizen-overflow` | Wrap content in a container and add overflow handling
+`.citizen-overflow-sticky-header` | Make an element sticky in the overflow container (put it on the `<tr>` if it is a table)
 `.citizen-table-nowrap` | Disable table wrapping
 `.wikitable` | Apply Citizen's wikitable styles
 `.wikitable--border` | Add vertical border to Citizen wikitable, use with `.wikitable`
