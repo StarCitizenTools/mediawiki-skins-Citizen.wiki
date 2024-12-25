@@ -69,3 +69,11 @@ Icons might need to be "flipped" to be visible in dark theme. Simply add the fol
 ```CSS
 filter: var( --filter-invert );
 ```
+
+## Disable sticky header
+Sticky header can be disabled per page or globally by setting `display: none` on the `#citizen-page-header-sticky-sentinel` element:
+```CSS
+#citizen-page-header-sticky-sentinel {
+  display: none;
+}
+```
