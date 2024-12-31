@@ -77,3 +77,28 @@ Sticky header can be disabled per page or globally by setting `display: none` on
   display: none;
 }
 ```
+
+## Adding sticky header to overflow element or table
+Sticky header can be added to elements wrapped by `citizen-overflow` (e.g. wikitable) by adding the `citizen-overflow-sticky-header` class to the element to be stickied.
+
+For div elements:
+```html
+<div class="citizen-overflow">
+  <div class="citizen-overflow-sticky-header">I am sticky 👍</div>
+  <div>I am not sticky 👎</div>
+</div>
+```
+
+For wikitext table:
+```mediawiki
+{| class="wikitable"
+|- class="citizen-overflow-sticky-header"
+! Header text !! Header text !! Header text
+|-
+| Example || Example || Example
+|-
+| Example || Example || Example
+|-
+| Example || Example || Example
+|}
+```
