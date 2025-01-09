@@ -4,5 +4,6 @@ A list of curated wikis that uses Citizen as the main skin.
 - [Tolkien Gateway](https://tolkiengateway.net)
 - [The Apple Wiki](https://theapplewiki.com)
 - [Coasterpedia](https://coasterpedia.net)
-- [Dustloop Wiki](https://www.dustloop.com)
+- [Dustloop Wiki](https://dustloop.com)
 - [Prism Party](https://www.prismparty.net)
+- [Untitled Tag Game Wiki](https://utg.miraheze.org)
