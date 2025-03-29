@@ -31,10 +31,10 @@ For more detailed usage on defining specific styles for each theme, see the guid
 #### Accent
 Name | Description | WMUI equivalent
 :--- | :--- | :---
-`--color-progressive` | Primary color | ![#36c](https://via.placeholder.com/15/36c/000000?text=+) `#36c`
-`--color-destructive` | Destructive color | ![#d33](https://via.placeholder.com/15/d33/000000?text=+) `#d33`
-`--color-success` | Success color | ![#00af89](https://via.placeholder.com/15/00af89/000000?text=+) `#00af89`
-`--color-warning` | Warning color | ![#fc3](https://via.placeholder.com/15/fc3/000000?text=+) `#fc3`
+`--color-progressive` | Primary color | `#3366CC`
+`--color-destructive` | Destructive color | `#d33`
+`--color-success` | Success color | `#00af89`
+`--color-warning` | Warning color | `#fc3`
 
 #### Border
 Use the following rule, you might have to specify which border (e.g. `border-top-color` for `border-top`)
@@ -45,11 +45,11 @@ border-color: var( --border-color-base );
 #### Surface
 Name | Description | WMUI equivalent
 :--- | :--- | :---
-`--color-surface-0` | **Site background only** | ![#fff](https://via.placeholder.com/15/fff/000000?text=+) `#fff`
-`--color-surface-1` | Surface background 1 **(This is not the same as background 0)** | ![#fff](https://via.placeholder.com/15/fff/000000?text=+) `#fff`
-`--color-surface-2` | Surface background 2 | ![#f8f9fa](https://via.placeholder.com/15/f8f9fa/000000?text=+) `#f8f9fa`
-`--color-surface-3` | Surface background 3 | ![#eaecf0](https://via.placeholder.com/15/eaecf0/000000?text=+) `#eaecf0`
-`--color-surface-4` | Surface background 4 | ![#c8ccd1](https://via.placeholder.com/15/c8ccd1/000000?text=+) `#c8ccd1`, ![#a2a9b1](https://via.placeholder.com/15/a2a9b1/000000?text=+) `#a2a9b1`
+`--color-surface-0` | **Site background only** | `#fff`
+`--color-surface-1` | Surface background 1 **(This is not the same as background 0)** | `#fff`
+`--color-surface-2` | Surface background 2 | `#f8f9fa`
+`--color-surface-3` | Surface background 3 | `#eaecf0`
+`--color-surface-4` | Surface background 4 | `#c8ccd1`, `#a2a9b1`
 
 #### Shadow
 Name | Description | WMUI equivalent
@@ -60,9 +60,9 @@ Name | Description | WMUI equivalent
 #### Text
 Name | Description | WMUI equivalent
 :--- | :--- | :---
-`--color-emphasized` | Emphasized text color for title text | ![#000](https://via.placeholder.com/15/000/000000?text=+) `#000`
-`--color-base` | Base text color for body text | ![#202122](https://via.placeholder.com/15/202122/000000?text=+) `#202122`
-`--color-subtle` | Subtle text color for caption text | ![#54595d](https://via.placeholder.com/15/54595d/000000?text=+) `#54595d`, ![#72777d](https://via.placeholder.com/15/72777d/000000?text=+) `#72777d`
+`--color-emphasized` | Emphasized text color for title text | `#000`
+`--color-base` | Base text color for body text | `#202122`
+`--color-subtle` | Subtle text color for caption text | `#54595d`, `#72777d`
 
 ### Icons
 #### Patching icon color in dark theme
