@@ -22,6 +22,7 @@ Class | Description
 `.wikitable` | Apply Citizen's wikitable styles
 `.wikitable--border` | Add vertical border to Citizen wikitable, use with `.wikitable`
 `.wikitable--stripe` | Add striped rows to Citizen wikitable, use with `.wikitable`
+`.wikitable--fluid` | Make Citizen wikitable goes full width
 
 For more detailed usage on defining specific styles for each theme, see the guide for [adapting dark mode on MediaWiki](https://www.mediawiki.org/wiki/Recommendations_for_night_mode_compatibility_on_Wikimedia_wikis#Target_night_mode_using_standard_media_query_as_well_as_HTML_classes).
 
