@@ -31,7 +31,7 @@ For more detailed usage on defining specific styles for each theme, see the guid
 #### Accent
 Name | Description | WMUI equivalent
 :--- | :--- | :---
-`--color-progressive` | Primary color | `#3366CC`
+`--color-progressive` | Primary color | `#36c`
 `--color-destructive` | Destructive color | `#d33`
 `--color-success` | Success color | `#00af89`
 `--color-warning` | Warning color | `#fc3`
