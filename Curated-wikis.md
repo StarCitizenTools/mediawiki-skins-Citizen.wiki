@@ -3,6 +3,7 @@ A list of curated wikis that uses Citizen as the main skin.
 - [Star Citizen Wiki](https://starcitizen.tools)
 - [Tolkien Gateway](https://tolkiengateway.net)
 - [The Apple Wiki](https://theapplewiki.com)
+- [求聞百科](https://www.qiuwenbaike.cn)
 - [Coasterpedia](https://coasterpedia.net)
 - [Dustloop Wiki](https://dustloop.com)
 - [Prism Party](https://www.prismparty.net)
