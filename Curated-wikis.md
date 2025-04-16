@@ -9,3 +9,4 @@ A list of curated wikis that uses Citizen as the main skin.
 - [Prism Party](https://www.prismparty.net)
 - [Untitled Tag Game Wiki](https://utg.miraheze.org)
 - [The Outlaster Wiki](https://outlaster.peakprecision.wiki)
+- [The EUC Wiki](https://monowheel.wiki)
