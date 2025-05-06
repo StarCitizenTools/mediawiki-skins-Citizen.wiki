@@ -16,7 +16,7 @@ Class | Description
 `.floatright` | Responsive float right, commonly used in templates like infobox
 `.floatleft` | Responsive float left
 `.floatnone` | Clear both sides
-`.citizen-search-trigger` | Trigger Search UI
+`.citizen-search-trigger` | Make the element trigger the Search UI
 `.citizen-overflow` | Wrap content in a container and add overflow handling
 `.citizen-overflow-sticky-header` | Make an element sticky in the overflow container (put it on the `<tr>` if it is a table)
 `.citizen-table-nowrap` | Disable table wrapping
