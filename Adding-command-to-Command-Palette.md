@@ -1,5 +1,3 @@
-> ⚠️ Command Palette is currently experimental. Interfaces might change over time.
-
 This documentation is a work in progress. Please refer to the examples below for references.
 
 ## Examples
