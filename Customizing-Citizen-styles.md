@@ -5,11 +5,13 @@ This page is about how you can customize Citizen styles on your wiki.
 ## Quick start
 1. If you don't know how to write CSS and use Dev Tools, it is highly recommended to learn those to make your time much easier! [Guide on DevTools](https://river.me/blog/dev-tools/)
 2. Set [$wgAllowSiteCSSOnRestrictedPages](https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:$wgAllowSiteCSSOnRestrictedPages) to `true` to allow site styles to work on some special pages (e.g. Special:UserLogin).
-3. Try changing `--color-primary__h` to a different value in `MediaWiki:Citizen.css` on your wiki:
+3. Try changing `--color-progressive-oklch__h` to a different value in `MediaWiki:Citizen.css` on your wiki:
 ```css
 :root {
     /* Pink is the new black */
-    --color-primary__h: 320;
+    --color-progressive-oklch__h: 350;
+    /* Optional: HSL fallback for browser that does not support OKLCH */
+    --color-progressive-hsl__h: 320;
 }
 ```
 
@@ -31,9 +33,9 @@ To change your primary color, simply convert your desired color to HSL to set th
 
 Property | Description | Default value
 :--- | :--- | :---
-`--color-primary__h` | Hue of primary color, this will affect other text and surface colors | `220`
-`--color-primary__s` | Saturation of primary color in light mode | `60%`
-`--color-primary__l` | Lightness of primary color in light mode | `50%`
+`--color-progressive-oklch__h` | Hue of primary color, this will affect other text and surface colors | `262.29`
+`--color-progressive-oklch__c` | Chroma of primary color in light mode | `0.1679`
+`--color-progressive-oklch__l` | Lightness of primary color in light mode | `53.25%`
 
 ### Themes
 You can use these class to define custom styles for each theme.
