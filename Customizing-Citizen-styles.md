@@ -23,13 +23,14 @@ It is recommended to use Citizen CSS variables directly because they are adapted
 [Supported extensions](https://github.com/StarCitizenTools/mediawiki-skins-Citizen#skinstyles) use the same variables. Please feel free to [open an issue](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/issues) or [submit a PR](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/pulls) if you want to [add new support](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/wiki/Adding-extension-SkinStyles). 
 
 ### Primary color
-Citizen uses the HSL syntax for primary color to calculate right colors for different themes, including surface colors, text colors, etc.
+Citizen uses the OKLCH syntax for primary color to calculate right colors for different themes, including surface colors, text colors, etc.
+For browser that does not support OKLCH, it will fallback to HSL colors.
 
 Primary colors are then apply throughout all UI elements, including all supported extensions through skinStyles.
 
-By default, Citizen uses the Wikimedia UI default primary color: ![#36c](https://via.placeholder.com/15/36c/000000?text=+) `#36c` / `hsl(220,60%,50%)`
+By default, Citizen uses the Codex default progressive color: `#36c`
 
-To change your primary color, simply convert your desired color to HSL to set the following variables:
+To change your primary color, simply convert your desired color to OKLCH to set the following variables:
 
 Property | Description | Default value
 :--- | :--- | :---
