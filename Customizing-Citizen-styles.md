@@ -70,7 +70,7 @@ To customize light theme colors, you can:
 
 ```css
 /* Make light theme great again */
-:root.skin-theme-clientpref-light {
+:root.skin-theme-clientpref-day {
     --color-surface-0: red;
     --color-surface-1: lime;
     --color-surface-2: fuchsia;
