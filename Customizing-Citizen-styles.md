@@ -66,7 +66,7 @@ Property | Description
 `--color-subtle` | Subtle text color (e.g. caption)
 
 #### Examples
-To customize light theme color scheme, you can:
+To customize light theme colors, you can:
 
 ```css
 /* Make light theme great again */
@@ -81,6 +81,37 @@ To customize light theme color scheme, you can:
     --color-base--subtle: cornflowerblue;
 }
 ```
+
+To customize dark theme colors, you can:
+
+```css
+/* Blackpink in your area */
+:root.skin-theme-clientpref-night {
+    --color-surface-0: black;
+    --color-surface-1: black;
+    --color-surface-2: black;
+    --color-surface-3: black;
+    --color-surface-4: black;
+    --color-base: pink;
+    --color-base--emphasized: pink;
+    --color-base--subtle: pink;
+}
+
+/* Automatic mode */
+@media screen and (prefers-color-scheme: dark) {
+	:root.skin-theme-clientpref-os {
+         --color-surface-0: black;
+        --color-surface-1: black;
+        --color-surface-2: black;
+        --color-surface-3: black;
+        --color-surface-4: black;
+        --color-base: pink;
+        --color-base--emphasized: pink;
+        --color-base--subtle: pink;
+    }
+}
+```
+Note that you will need to set automatic mode in addition of the night mode color.
 
 ## Changing fonts
 Citizen uses CSS variable to define fonts used through the skin and extension styles.
