@@ -100,7 +100,7 @@ To customize dark theme colors, you can:
 /* Automatic mode */
 @media screen and (prefers-color-scheme: dark) {
 	:root.skin-theme-clientpref-os {
-         --color-surface-0: black;
+        --color-surface-0: black;
         --color-surface-1: black;
         --color-surface-2: black;
         --color-surface-3: black;
