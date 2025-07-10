@@ -104,3 +104,17 @@ For wikitext table:
 | Example || Example || Example
 |}
 ```
+
+### Search trigger
+
+Citizen has an utility class called `.citizen-search-trigger` that can be used to trigger the search popup.
+
+To create a button that opens search:
+```html
+<div class="citizen-search-trigger">Click me to open search</div>
+```
+
+To create a button that opens search and prefill text:
+```html
+<div class="citizen-search-trigger" data-citizen-search-prefill="Template:">Click me to search templates</div>
+```
