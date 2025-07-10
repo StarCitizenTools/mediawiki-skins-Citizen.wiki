@@ -105,7 +105,7 @@ For wikitext table:
 |}
 ```
 
-### Search trigger
+## Search trigger
 
 Citizen has an utility class called `.citizen-search-trigger` that can be used to trigger the search popup.
 
