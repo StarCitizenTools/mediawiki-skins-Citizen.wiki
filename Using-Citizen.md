@@ -1,4 +1,4 @@
-This page is about how you can use Citizen styles on your wiki pages and templates.
+This page is about how you can use Citizen on your wiki pages and templates.
 
 [Click here](https://github.com/StarCitizenTools/mediawiki-skins-Citizen/wiki/Customizing-Citizen-styles) for information on how to customize Citizen styles for your wiki.
 
