@@ -1,6 +1,6 @@
 '''''Work in Progress'''''
 
-* [https://github.com/StarCitizenTools/mediawiki-skins-Citizen/wiki/Using-Citizen-styles Using Citizen styles on your wiki]
+* [https://github.com/StarCitizenTools/mediawiki-skins-Citizen/wiki/Using-Citizen Using Citizen on your wiki]
 * [https://github.com/StarCitizenTools/mediawiki-skins-Citizen/wiki/Customizing-Citizen-styles Customize Citizen styles for your wiki]
 * [https://github.com/StarCitizenTools/mediawiki-skins-Citizen/wiki/Curated-wikis Curated wikis that uses Citizen]
 * [https://github.com/StarCitizenTools/mediawiki-skins-Citizen/wiki/Adding-command-to-Command-Palette Adding command to Command Palette]
