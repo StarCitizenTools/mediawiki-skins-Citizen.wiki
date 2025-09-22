@@ -11,3 +11,4 @@ A list of curated wikis that uses Citizen as the main skin.
 - [The Outlaster Wiki](https://outlaster.peakprecision.wiki)
 - [The EUC Wiki](https://monowheel.wiki)
 - [Battlestar Wiki](https://en.battlestarwiki.org)
+- [Industrialist Wiki](https://industrialist.miraheze.org)
