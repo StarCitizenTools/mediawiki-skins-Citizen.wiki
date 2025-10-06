@@ -155,3 +155,20 @@ To change the page width on the WasabiMayo page, you can:
     --width-layout: 100vw;
 }
 ```
+
+## Disable image hover zooming effect
+
+```css
+:root {
+    --transform-image-hover: none;
+}
+```
+
+## Disable frosted glass effect
+
+```css
+:root {
+    --backdrop-filter-frosted-glass: none;
+    --opacity-glass: 1;
+}
+```
