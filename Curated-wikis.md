@@ -12,3 +12,4 @@ A list of curated wikis that uses Citizen as the main skin.
 - [The EUC Wiki](https://monowheel.wiki)
 - [Battlestar Wiki](https://en.battlestarwiki.org)
 - [Industrialist Wiki](https://industrialist.miraheze.org)
+- [Soulframe Wiki](https://wiki.avakot.org)
