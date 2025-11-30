@@ -1,1 +1,0 @@
-Moved to https://starcitizentools.github.io/mediawiki-skins-Citizen/community/showcase
