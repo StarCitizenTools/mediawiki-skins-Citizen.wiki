@@ -2,5 +2,4 @@ Most of the documentations are moved to https://starcitizentools.github.io/media
 
 * [https://github.com/StarCitizenTools/mediawiki-skins-Citizen/wiki/Using-Citizen Using Citizen on your wiki]
 * [https://github.com/StarCitizenTools/mediawiki-skins-Citizen/wiki/Customizing-Citizen-styles Customize Citizen styles for your wiki]
-* [https://github.com/StarCitizenTools/mediawiki-skins-Citizen/wiki/Adding-command-to-Command-Palette Adding command to Command Palette]
 
